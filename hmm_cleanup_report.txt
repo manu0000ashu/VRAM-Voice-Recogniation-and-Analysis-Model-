@@ -1,0 +1,95 @@
+
+# HMM Directory Cleanup Report
+
+## Cleanup Summary
+- **Date:** Wed Feb  4 12:11:19 IST 2026
+- **Directory:** /Users/ashirwadbhardwaj/VCAS/HMM
+- **Files Removed:** 21
+- **Files Failed:** 0
+- **Important Files Preserved:** 54
+
+## Removed Files
+- __pycache__/
+- siamese_test_env.py
+- scalable_siamese_verifier.py
+- self_learning_verifier.py
+- ultra_high_accuracy_verifier.py
+- speaker_verifier.py
+- optimized_verifier.py
+- advanced_speaker_verifier.py
+- improved_speaker_verifier.py
+- ultimate_speaker_verifier.py
+- next_gen_verifier.py
+- evaluate_speaker_verification.py
+- evaluate_advanced_verifier.py
+- evaluate_improved_verifier.py
+- evaluate_ultimate_verifier.py
+- evaluate_next_gen_verifier.py
+- final_siamese_evaluation.py
+- create_speaker_pairs.py
+- create_speaker_pairs_large.py
+- model_comparison.py
+- play_speaker_pairs.py
+
+## Failed Removals
+None
+
+## Preserved Important Files
+- comprehensive_research_paper.py
+- manual_audio_tester.py
+- improved_speaker_model.pkl
+- final_siamese_model.pkl
+- comprehensive_speaker_verification_research_paper.md
+- self_learning_results.csv
+- quick_audio_test.py
+- evaluation_metrics.csv
+- epoch_progress_analysis.py
+- test_metrics.csv
+- requirements.txt
+- detailed_data_flow.png
+- optimized_final_results.csv
+- ultra_high_accuracy_results.csv
+- speaker_model.joblib
+- detailed_score_analysis.png
+- targeted_70_metrics.csv
+- ultimate_speaker_model.pkl
+- hmm_model.py
+- final_siamese_metrics.csv
+- optimized_final_model.pkl
+- fast_audio_test.py
+- model_performance_evolution.png
+- comprehensive_speaker_verification_research_paper.txt
+- test_results_visualization.png
+- output.csv
+- audio_processor.py
+- ultimate_output.csv
+- advanced_output.csv
+- achievement_summary.py
+- ultra_high_accuracy_model.pkl
+- advanced_evaluation_metrics.csv
+- hmm_file_importance_analysis.txt
+- speaker_pairs.csv
+- targeted_70_model.pkl
+- test_results.csv
+- technology_stack_analysis.png
+- technical_architecture_flow.png
+- ultra_high_accuracy_metrics.csv
+- optimized_final_metrics.csv
+- speaker_pairs_1000.csv
+- targeted_70_results.csv
+- research_paper_summary.txt
+- advanced_speaker_model.pkl
+- technical_architecture_analysis.py
+- ultimate_evaluation_metrics.csv
+- improved_output.csv
+- final_siamese_results.csv
+- epoch_progress_analysis.png
+- optimized_results.csv
+- improved_evaluation_metrics.csv
+- speaker_models/speaker_test_speaker.pkl
+- speaker_data/audio_files.txt
+- speaker_data/speaker_2ojo7YRL7Gck83Z3.csv
+
+## Space Saved
+Approximately 21 files removed from HMM directory.
+All important outputs, models, and core functionality preserved.
